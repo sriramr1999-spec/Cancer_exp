@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: Cancer hospitalisation costs and financial hardship in India before and after PM-JAY (NSS 2017-18 and 2025)"
+version: 1.0.0
+date-released: 2026-12-23
+license: MIT
+authors:
+  - family-names: "Thambi Vijay"
+    given-names: "Sriram Ragul"
+    affiliation: "School of Management, CMR University, Bengaluru, India"
+    orcid: "https://orcid.org/0009-0008-0249-8849"
+  - family-names: "Alasmari"
+    given-names: "Ahmad A."
+    affiliation: "Department of Management Information Systems, University of Tabuk, Saudi Arabia"
+  - family-names: "Vadivel"
+    given-names: "Thanikachalam"
+    affiliation: "School of Management, CMR University, Bengaluru, India"
+    orcid: "https://orcid.org/0000-0001-6351-3792"
+  - family-names: "MK"
+    given-names: "Vignesh"
+    affiliation: "Department of Common Core Curriculum, CMR University, Bengaluru, India"
+    orcid: "https://orcid.org/0009-0007-7526-4202"
+  - family-names: "Udaiyan"
+    given-names: "Suresh"
+    affiliation: "Department of Biotechnology, Bharathidasan University, Tiruchirappalli, India"
+    orcid: "https://orcid.org/0000-0003-1143-3074"
+keywords: ["PM-JAY", "cancer", "catastrophic health expenditure", "India", "NSS", "causal forest"]

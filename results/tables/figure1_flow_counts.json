@@ -1,0 +1,41 @@
+{
+ "flow": {
+  "2017-18": {
+   "households": 113823,
+   "hospitalisation records": 93925,
+   "childbirth": 27686,
+   "non-childbirth": 66239,
+   "cancer": 1606,
+   "comparison": 6160,
+   "other": 58473,
+   "model sample": 7759
+  },
+  "2025": {
+   "households": 139732,
+   "hospitalisation records": 121584,
+   "childbirth": 34794,
+   "non-childbirth": 86790,
+   "cancer": 3283,
+   "comparison": 9416,
+   "other": 74091,
+   "model sample": 12699
+  }
+ },
+ "insurance": {
+  "linked": 2521,
+  "unlinked": 762,
+  "pmjay": 1032,
+  "state": 534,
+  "none": 625,
+  "other_ins": 330,
+  "main": 2191
+ },
+ "model_cancer": {
+  "2017-18": 1606,
+  "2025": 3283
+ },
+ "model_comparison": {
+  "2017-18": 6153,
+  "2025": 9416
+ }
+}
